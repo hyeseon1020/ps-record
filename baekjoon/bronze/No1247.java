@@ -5,6 +5,7 @@ import java.util.*;
 import java.math.*;
 
 public class No1247 {
+    //부호
     private static final BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     private static StringTokenizer st;
 
