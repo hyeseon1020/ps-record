@@ -1,10 +1,12 @@
 package bronze;
 
-import java.util.*;
-import java.math.*;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.StringTokenizer;
 
 public class No1568 {
-    //새
+    // 새
     private static final BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     private static StringTokenizer st;
 
@@ -23,6 +25,7 @@ public class No1568 {
         int n = Integer.parseInt(next());
         int k = 1;
         int count = 0;
+
         while (n > 0) {
             if (n < k) {
                 k = 1;
@@ -30,7 +33,7 @@ public class No1568 {
             n -= k++;
             count++;
         }
+
         System.out.println(count);
     }
-
 }
