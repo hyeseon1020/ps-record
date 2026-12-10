@@ -5,6 +5,7 @@ import java.util.*;
 import java.math.*;
 
 public class No1333 {
+    //부재중 전화
     private static final BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     private static StringTokenizer st;
 
