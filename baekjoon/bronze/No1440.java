@@ -4,7 +4,7 @@ import java.io.*;
 import java.util.*;
 import java.math.*;
 
-public class 1440 {
+public class No1440 {
     //타임머신
     private static final BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
     private static StringTokenizer st;
